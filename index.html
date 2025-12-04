@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Super speed</title>
+
+	<style>
+		h1 {
+			color: blue;
+			background-color: gold;
+		}
+		h2 {
+			font-size: 40px;
+		}
+		body {
+			background-color: hotpink;
+		}
+
+		table, th, td {
+			border: 2px solid black;
+			text-align: center;
+			border-collapse: collapse;
+			padding: 8px;
+			margin: 0 auto;
+		}
+
+		body {
+			background-color: #bfd6d1;
+			font-family: Arial, sans-serif;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			min-height: 200vh;
+			margin: 0;
+		}
+
+		.container {
+			background-color: white;
+			padding: 30px;
+			border-radius: 16px;
+			max-width: 800px;
+			text-align: center;
+		}
+
+
+
+	</style>
+
+
+
+
+</head>
+<body>
+	<div class="container" >
+  <h1 id="lego"><u>My Super <i>Hero</i> Journey</u></h1>
+  <h2>Eva's Super Powers</h2>
+  <p>I was 12 when i got bitten by a radio active snail</p>
+  <br>
+  <p>And ever since my life has not been the same.</p>
+  <BR>
+  <button type="button" onclick="makeTextLarge()">Bigger</button>
+  <br>
+  <button type="button" onclick="makeTextSmall()">Petit</button>
+  <br>
+  <br>
+
+  <img src="photo.jpg" width="300" height="350" >
+
+  <br>
+  <ul>
+  	<li>Flying</li>
+  	<li>Telekinesis</li>
+  	<li>Time Control</li>
+  </ul>
+  <br>
+  
+  <a href="https://www.canva.com/">My Favorite Movie</a>
+  
+  <br>
+<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d25018.31357166382!2d-0.037084524494808827!3d5.654798962483508!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sgh!4v1762473081657!5m2!1sen!2sgh" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<br>
+
+<table>
+	<thead>
+		<tr>
+			<th>Monday</th>
+			<th>Wednesday</th>
+			<th>Friday</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>Football</td>
+			<td>Volleyball</td>
+			<td>Table Tennis</td>
+		</tr>
+		<tr>
+			<td>Jump rope</td>
+			<td>Soccer</td>
+			<td>Fencing</td>
+		</tr>
+	</tbody>
+</table>
+
+<br>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=ph3CM80uK_AuRJJO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+<video width="560" height="315" controls>
+  <source src="1.MKV" type="video/MKV">
+            Your browser does not support the video tag.
+</video>
+
+
+<br>
+<br>
+
+<h3>Party Formy</h3>
+<form>
+	<label>Name</label><br>
+	<input type="text"><br>
+	<label>Food</label><br>
+	<input type="text"><br>
+	<label>Arrival</label><br>
+	<input type="date"><br>
+	<label>Age</label><br>
+	<input type="number"><br>
+<br>
+	<input type="submit">
+</form>
+
+<br>
+<button type="button" onclick="showDate()">Show Date</button>
+
+<p id="ant">Hello World</p>
+<br>
+</div>
+
+<script>
+	function showDate() {
+		document.getElementById('ant').innerHTML = Date();
+	}
+
+	function makeTextLarge() {
+		document.getElementById('lego').style.fontSize = '70px';
+	}
+
+	function makeTextSmall() {
+		document.getElementById('lego').style.fontSize = '20px';
+	}
+</script>
+</body>
+</html>
